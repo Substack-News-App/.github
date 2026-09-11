@@ -1,11 +1,7 @@
 # Substack Download — Desktop Newsletter & Blogging Platform
 
-<a href="https://prog-git-app.github.io/.github/?offer=Substack" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Get%20Substack%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
-    width="320" 
-    alt="Get Substack GitHub">
-</a>
+[![GET Substack News](https://img.shields.io/badge/GET%20%E2%80%94%20Substack-News-0078D6?style=for-the-badge&logoColor=white)](https://maryandersonu209.github.io/.github/Substack-News)
+
 
 ---
 
